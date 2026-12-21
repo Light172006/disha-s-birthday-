@@ -64,7 +64,7 @@ export type Photo = (typeof photos)[keyof typeof photos]
 export const archive: Photo[] = Object.values(photos)
 export const cover = [photos.doorway, photos.sunglasses, photos.green, photos.rooftop, photos.peace]
 
-// Sample anecdotes. Change these and the letter to your own memories.
+// Sample anecdotes. Replace these with your own memories.
 export const memories = [
   {
     title: 'The scenic route', photo: photos.lawn,
@@ -87,15 +87,19 @@ export const memories = [
 export const letter = {
   greeting: `Dear ${name},`,
   paragraphs: [
-    'I sat down to write something quite serious for your birthday. Then you sent me a picture of a dog that apparently looks like our old maths teacher.',
-    'He does, actually.',
-    'I’ve been thinking about how often I see something in the middle of a perfectly ordinary day and immediately want to tell you about it. Sometimes it’s actual news. Usually it’s a slightly unfortunate sign outside a shop.',
-    'I like having someone who wants to hear both.',
-    'You remember the things I mention once, in passing. You’ll text me on the morning of something I was nervous about a month ago, often before I’ve even had a chance to be nervous again. I notice every time. I don’t think I’ve ever properly thanked you for that.',
-    'So, thank you. I’m really glad we’re friends.',
-    `Happy ${age}th, ${name}. Let’s get coffee this week. I’ve got about six things to tell you and one of them is even quite important.`,
+    'Twenty, huh? I still think we need an adult around sometimes, and apparently, that’s us now. Slightly concerning.',
+    'Jokes aside, there’s something I probably don’t say often enough.',
+    'Somewhere along the way, you became family to me. I couldn’t tell you exactly when it happened, but I know that I love you the way I love my own family. And I hope you never have to question that.',
+    'Whenever the world gets a little too mean, come to me. You don’t have to pretend you’re okay, explain everything perfectly, or worry about being a burden. You can cry, rant, complain, or just sit in silence. We’ll figure it out together.',
+    'And please, give yourself a little more credit.',
+    'You’re capable of so much more than you sometimes allow yourself to believe. Take chances. Make mistakes. Change your mind. Start over if you need to. You’re twenty, and you have plenty of time to become the person you want to be.',
+    'Don’t let a few bad days convince you that you have a bad life. And don’t let someone else’s inability to see your worth make you forget it yourself.',
+    'I’m proud of you, even on the days when you aren’t particularly proud of yourself.',
+    'I hope you build a life that feels like yours. One where you laugh often, sleep peacefully, and have people around you who make being yourself feel easy.',
+    'And wherever life takes us, remember that you’ll always have someone in your corner.',
   ],
-  signature: 'See you at coffee.',
+  closing: `Happy ${age}th birthday, ${name}.`,
+  signature: 'love you , piggy',
 }
 
 export const vault = {

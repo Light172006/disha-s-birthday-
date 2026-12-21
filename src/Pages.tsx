@@ -120,6 +120,7 @@ export function Note() {
     <article className="letter">
       <p className="hand">{letter.greeting}</p>
       {letter.paragraphs.map(p => <motion.p {...reveal} key={p}>{p}</motion.p>)}
+      <p><strong>{letter.closing}</strong></p>
       <p className="hand">{letter.signature}</p>
     </article>
   </Chapter>
