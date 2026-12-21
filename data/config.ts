@@ -101,7 +101,7 @@ export const letter = {
 export const vault = {
   intro: 'There’s one more thing in here.',
   hold: 'Hold to unlock',
-  title: 'Dinner on me',
-  detail: 'You pick the place. I’ll book the table and take care of the bill. Dessert is assumed.',
+  title: 'Dinner’s on you',
+  detail: 'You pick the place. I’ll book the table. You pay the bill. I made the website.',
   finePrint: 'Valid for one dinner. No expiry date.',
 }
